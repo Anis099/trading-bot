@@ -1,0 +1,20 @@
+2026-04-22 14:15:11,077 | INFO | validators | Inputs validated — Symbol: BTCUSDT, Side: BUY, Type: MARKET, Qty: 0.001, Price: None
+2026-04-22 14:15:12,193 | INFO | client | Binance Futures Testnet client initialized successfully.
+2026-04-22 14:15:12,193 | INFO | orders | Placing MARKET order — Symbol: BTCUSDT, Side: BUY, Qty: 0.001
+2026-04-22 14:15:13,371 | ERROR | orders | Binance API error (MARKET): APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:15:13,371 | ERROR | cli | Order failed: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:16:00,146 | INFO | validators | Inputs validated — Symbol: BTCUSDT, Side: BUY, Type: MARKET, Qty: 0.001, Price: None
+2026-04-22 14:16:01,107 | INFO | client | Binance Futures Testnet client initialized successfully.
+2026-04-22 14:16:01,107 | INFO | orders | Placing MARKET order — Symbol: BTCUSDT, Side: BUY, Qty: 0.001
+2026-04-22 14:16:01,960 | ERROR | orders | Binance API error (MARKET): APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:16:01,960 | ERROR | cli | Order failed: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:16:50,918 | INFO | validators | Inputs validated — Symbol: BTCUSDT, Side: BUY, Type: MARKET, Qty: 0.001, Price: None
+2026-04-22 14:16:51,826 | INFO | client | Time offset calculated: -3668ms
+2026-04-22 14:16:52,756 | INFO | client | Binance Futures Testnet client initialized successfully.
+2026-04-22 14:16:52,756 | INFO | orders | Placing MARKET order — Symbol: BTCUSDT, Side: BUY, Qty: 0.001
+2026-04-22 14:16:53,556 | INFO | orders | MARKET order response: {'orderId': 13060748121, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJfd2dc388482f31d39a2d0', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776847609845}
+2026-04-22 14:17:33,890 | INFO | validators | Inputs validated — Symbol: BTCUSDT, Side: SELL, Type: LIMIT, Qty: 0.001, Price: 95000.0
+2026-04-22 14:17:34,671 | INFO | client | Time offset calculated: -3698ms
+2026-04-22 14:17:35,467 | INFO | client | Binance Futures Testnet client initialized successfully.
+2026-04-22 14:17:35,467 | INFO | orders | Placing LIMIT order — Symbol: BTCUSDT, Side: SELL, Qty: 0.001, Price: 95000.0
+2026-04-22 14:17:36,282 | INFO | orders | LIMIT order response: {'orderId': 13060750183, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJd3aef5f2786b9299ad59f6', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776847652575}
